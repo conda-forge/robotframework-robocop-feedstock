@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "9.5.0"
+  version: "9.5.1"
   summary: Static code analysis tool (linter) and code formatter for Robot Framework
   python_check_max: "3.15"
 
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/robotframework-robocop/robotframework_robocop-${{ version }}.tar.gz
-  sha256: 01781a53cbc352e59906d99fb282a63b856eafec08dc38c8da354458cf534dc7
+  sha256: 339e2ec04532bb3df6be8da9daa2f0be658392ee387f9389567c8149aa486ff4
 
 build:
   number: 0
